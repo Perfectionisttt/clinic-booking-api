@@ -221,3 +221,11 @@ register/login, duplicate specialization, validators and the appointment state m
 Built as a portfolio project demonstrating advanced .NET concepts:
 Clean Architecture, CQRS, MediatR pipeline behaviors, FluentValidation,
 EF Core, JWT security and the Result pattern.
+
+## 🖥️ Frontend (Angular)
+
+An Angular 22 frontend lives in [`frontend/`](frontend/README.md): landing page,
+doctor search/booking, patient appointments, doctor/admin management and an
+admin panel. Run the API, then `cd frontend && npm install && npm start`
+(http://localhost:4200). Deployment notes for MonsterASP.NET (IIS) are in
+[`frontend/README.md`](frontend/README.md).
